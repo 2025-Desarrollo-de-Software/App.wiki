@@ -1,7 +1,7 @@
 
 ![modelado DDD](https://github.com/user-attachments/assets/2302d455-eb7b-4a0a-a378-e47a2ff52913)
 
-BC: Usuarios
+## BC: Usuarios
 
 TipoRol (Enum)
 Define los roles posibles de un usuario: admin o usuarioComun.
@@ -20,7 +20,7 @@ Métodos: obtenerPorId, obtenerPorNombreUsuario, almacenar, actualizar.
 Encapsula el acceso a la persistencia de usuarios, siguiendo el patrón de Repository.
 
 
-BC: Destinos Favoritos
+## BC: Destinos Favoritos
 
 DestinoFavorito (Entity)
 Atributos: id, fechaHoraAlta, fechaHoraBaja.
@@ -30,7 +30,7 @@ RepositorioDestinosFavoritos (Repository)
 Métodos: existeDestinoEnLista, obtenerListaUsuario.
 Permite consultar y gestionar los destinos favoritos de los usuarios.
 
-BC: Calificaciones
+## BC: Calificaciones
 
 Calificacion (Entity)
 Atributos: fecha, estrellas, comentario, id.
@@ -44,7 +44,7 @@ RepositorioDestinos (Repository)
 Métodos: agregarDestino, modificarDestino.
 Maneja la persistencia de los destinos.
 
-BC: Notificaciones
+## BC: Notificaciones
 
 Notificacion (Entity)
 Atributos: fechaCreacion, mensaje, titulo, fueLeida, id.
@@ -58,7 +58,7 @@ RepositorioNotificaciones (Repository)
 Métodos: agregarNotificacion, obtenerNotificacion, actualizarNotificacion.
 Gestiona el almacenamiento de notificaciones.
 
-BC: Administración
+## BC: Administración
 
 ServicioAdministración (Service)
 Métodos: generarReporte, registrarLogError, registrarMetrica, exportarReporte.
@@ -76,7 +76,7 @@ tipoError (Enum)
 Valores: api, interno.
 Es un Enum, ya que representa un conjunto fijo de tipos de error posibles.
 
-Relación entre Clases y Bounded Contexts
+# Relación entre Clases y Bounded Contexts
 
 Usuarios administra la creación, actualización y roles de usuarios.
 
