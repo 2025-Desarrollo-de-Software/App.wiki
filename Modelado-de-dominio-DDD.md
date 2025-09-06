@@ -5,7 +5,7 @@ BC: Usuarios
 
 TipoRol (Enum)
 Define los roles posibles de un usuario: admin o usuarioComun.
-➡️ Es un Enum porque representa un conjunto finito e inmutable de valores predefinidos.
+Es un Enum porque representa un conjunto finito e inmutable de valores predefinidos.
 
 PreferenciasNotificación (Value Object)
 Atributos: notificacionesMail, notificacionesPantalla, notificacionesInmediatas.
